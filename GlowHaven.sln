@@ -3,7 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36511.14 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlowHaven", "GlowHaven\GlowHaven.csproj", "{D274EF39-6DBA-47F7-BC4D-D2B5133FE7DE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlowHaven.Web", "GlowHaven\GlowHaven.Web.csproj", "{D274EF39-6DBA-47F7-BC4D-D2B5133FE7DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlowHaven.Application", "GlowHaven.Application\GlowHaven.Application.csproj", "{3843CDAB-50DD-477D-9231-BFC197EC8B0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlowHaven.Domain", "GlowHaven.Domain\GlowHaven.Domain.csproj", "{A060C3FA-3075-4867-A8F3-B2C77A16D7F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GlowHaven.Infrastructure", "GlowHaven.Infrastructure\GlowHaven.Infrastructure.csproj", "{AAA15C19-4E2B-4A0A-A042-E92DC136E442}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{D274EF39-6DBA-47F7-BC4D-D2B5133FE7DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D274EF39-6DBA-47F7-BC4D-D2B5133FE7DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D274EF39-6DBA-47F7-BC4D-D2B5133FE7DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3843CDAB-50DD-477D-9231-BFC197EC8B0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3843CDAB-50DD-477D-9231-BFC197EC8B0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3843CDAB-50DD-477D-9231-BFC197EC8B0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3843CDAB-50DD-477D-9231-BFC197EC8B0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A060C3FA-3075-4867-A8F3-B2C77A16D7F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A060C3FA-3075-4867-A8F3-B2C77A16D7F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A060C3FA-3075-4867-A8F3-B2C77A16D7F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A060C3FA-3075-4867-A8F3-B2C77A16D7F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAA15C19-4E2B-4A0A-A042-E92DC136E442}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAA15C19-4E2B-4A0A-A042-E92DC136E442}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAA15C19-4E2B-4A0A-A042-E92DC136E442}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAA15C19-4E2B-4A0A-A042-E92DC136E442}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
